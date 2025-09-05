@@ -48,6 +48,8 @@ namespace Avalonia.Controls.Models.TreeDataGrid
         /// </summary>
         object? Tag { get; set; }
 
+        object? ErasedOptions();
+
         /// <summary>
         /// Determines whether or not this column is visible.
         /// </summary>
